@@ -18,3 +18,9 @@ def iqr_flag(s, k=1.5):
 
 def z_flag(s, t=3):
     return ((s - s.mean()) / s.std()).abs() > t
+
+def mad_flag(s, t=3.5):
+    med = s.median(); mad = (s - med).abs().median()
+    if mad == 0:  # > 50% identical values -> fall back to the mean absolute deviation
+        mad = (s - med).abs().mean() * 0.7979
+    return (0.6745 * (s - med) / mad).abs() > t
