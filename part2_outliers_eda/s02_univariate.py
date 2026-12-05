@@ -15,3 +15,6 @@ but they still CANNOT tell KEK (real) from a taxi with 6,022 employees (error) -
 def iqr_flag(s, k=1.5):
     q1, q3 = s.quantile([.25, .75]); iqr = q3 - q1
     return (s < q1 - k * iqr) | (s > q3 + k * iqr), (q1 - k * iqr, q3 + k * iqr)
+
+def z_flag(s, t=3):
+    return ((s - s.mean()) / s.std()).abs() > t
