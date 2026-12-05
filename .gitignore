@@ -11,6 +11,5 @@ venv/
 data/raw/*.csv
 data/processed/
 
-outputs/part2/
 outputs/part3/
 powerbi/
