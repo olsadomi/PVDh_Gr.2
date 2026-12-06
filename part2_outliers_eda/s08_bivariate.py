@@ -4,6 +4,9 @@
     Cramer's V (with Bergsma's bias correction) is used. Finding: status is more strongly related to the
     registration period (~0.35) than to the legal form (~0.26); period x age group ~0.64 -> redundancy (same source);
     size class is related to nothing (98% micro).
+8.2 Numeric: Spearman (rank-based), because the distributions are highly skewed; compared with Pearson
+    (large differences = non-linear relation or influence of extremes). Covariance vs correlation: covariance
+    depends on the units of the variables, correlation is scale-free.    
 """
 import matplotlib.pyplot as plt
 import numpy as np
@@ -11,6 +14,7 @@ import pandas as pd
 import seaborn as sns
 from scipy import stats
 
+from common.columns import C
 from common.config import OUT_PART2
 from common.utils import save_csv, save_figure, show, step
 
@@ -43,3 +47,31 @@ def categorical(a):
     chi2, p, dof, _ = stats.chi2_contingency(ct)
     print(f"\nLegal form x Status: chi2={chi2:,.0f}, df={dof}, p={p:.1e}, V={cramers_v(a['legal_form_group'], a['status']):.3f}")
     show(pd.crosstab(a["legal_form_group"], a["status"], normalize="index").mul(100).round(1))
+
+
+def numeric(a):
+    step("8.2 BIVARIATE - SPEARMAN vs PEARSON")
+    c = a[["employees_final", "owners_total", C.OWNERS_M, C.OWNERS_F, "age_years",
+           "is_active", "has_trade_name", C.YEAR]]
+    rho, r = c.corr(method="spearman"), c.corr(method="pearson")
+    show(rho.round(2))
+
+    # Pairs where Pearson and Spearman disagree -> non-linear relation or effect of the extremes
+    pairs = [(x, y) for i, x in enumerate(c.columns) for y in c.columns[i + 1:]]
+    cmp_ = pd.DataFrame([{"variable 1": x, "variable 2": y, "pearson": r.loc[x, y], "spearman": rho.loc[x, y]}
+                         for x, y in pairs])
+    cmp_["difference"] = cmp_["pearson"] - cmp_["spearman"]
+    cmp_ = cmp_.round(3).sort_values("difference", key=abs, ascending=False)
+    print("\nLargest Pearson - Spearman differences:"); show(cmp_.head(8))
+    save_csv(cmp_, OUT_PART2 / "11_pearson_vs_spearman.csv")
+
+    # Covariance vs correlation: covariance depends on the units (scale), correlation is standardised to [-1, 1]
+    cont = a[["employees_final", "owners_total", C.OWNERS_F, "age_years"]]
+    cov = cont.cov()
+    print("\nCovariance matrix (units of the variables, not comparable between pairs):"); show(cov.round(2))
+    print("Same pairs as Pearson correlation:"); show(cont.corr().round(3))
+    save_csv(cov.round(3), OUT_PART2 / "12_covariance.csv", index=True)
+    fig, axes = plt.subplots(1, 2, figsize=(15, 6))
+    sns.heatmap(rho, annot=True, fmt=".2f", cmap="RdBu_r", center=0, ax=axes[0]); axes[0].set_title("Spearman rho")
+    sns.heatmap(r, annot=True, fmt=".2f", cmap="RdBu_r", center=0, ax=axes[1]); axes[1].set_title("Pearson r (comparison)")
+    fig.tight_layout(); save_figure(fig, OUT_PART2 / "fig04_correlation.png")
