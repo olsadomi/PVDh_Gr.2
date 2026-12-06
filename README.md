@@ -2,7 +2,7 @@
 
 Reproducible data preparation and exploratory analysis of Kosovo's business registry for the **Data Preparation and Visualization** course (Prof. Mërgim Hoti; Asst. Blend Berisha).
 
-The project turns a raw ARBK registry snapshot into an analysis-ready, documented dataset. It audits data quality, resolves duplicate business records, standardizes and enriches fields, evaluates missingness, engineers analytical features, compares sampling methods, and reduces municipality-level sector data with PCA. The checked-in report tables and figures record the results of **Part I: Data Preprocessing**.
+The project turns a raw ARBK registry snapshot into an analysis-ready, documented dataset. It audits data quality, resolves duplicate business records, standardizes and enriches fields, evaluates missingness, engineers analytical features, compares sampling methods, and reduces municipality-level sector data with PCA. The checked-in report tables and figures record the results of **Part I: Data Preprocessing** and **Part II: Outlier Detection and Exploration**.
 
 ## Data
 
@@ -71,6 +71,31 @@ The cleaning choices are intentionally conservative: source fields remain availa
 
 ![PCA of municipality sector profiles](outputs/part1/fig05_pca_municipalities.png)
 
+## Part II: Outlier detection and exploration
+
+Run `python -m part2_outliers_eda` (after Part I) to execute ten stages that answer one question: **which extreme value is an error and which is a rare but real case?** The stages are isolated in `part2_outliers_eda/s01_...py` through `s10_...py`.
+
+| Area | Stages | Methods |
+| --- | --- | --- |
+| Outlier detection | s02–s05 | **Statistical:** IQR, z-score, MAD (original and log scale), Grubbs' test, Mahalanobis distance. **Contextual:** MAD within legal form × sector. **Collective:** months with unusual registration volume, days with mass status changes. **Proximity:** KNN distance (mean of k vs k-th neighbour, Euclidean vs Manhattan). **Density:** LOF and its sensitivity to `n_neighbors`. **Clustering:** distance to the nearest K-Means centroid. **Model-based:** Isolation Forest, One-Class SVM. **Domain rules:** test / gibberish business names. |
+| Removing incorrect detections | s06 | Broad name rule (508 flags) refined to 18; whitelist of large legal entities; explainable error rules; precision, recall and F1 of every method against the final verdict; treatment that keeps legitimate extremes. |
+| Summary statistics | s07 | Location (mean, median, trimmed mean, percentiles), spread (range, std, AAD, MAD, CV), shape (skewness, Pearson SK2, quartile asymmetry, kurtosis), histograms; categorical mode, frequency and entropy; KPIs. |
+| Bivariate and multivariate exploration | s08–s09 | Cramér's V, chi-square, Spearman vs Pearson, covariance vs correlation, Kruskal-Wallis, female ownership by sector; Kaplan-Meier survival, K-Means of municipalities, region × period × status pivot, municipality similarity (cosine, L1/L2/L∞, SMC vs Jaccard). |
+
+### Part II results
+
+- **Statistical and distance-based detectors cannot separate errors from real large employers.** Every one of them has precision below 1% against the final verdict; deleting what they flag would remove KEK, Trepça, Elkos and other real businesses. Only explainable domain rules reach high precision.
+- **20 confirmed errors** remain out of 271,948 records: 18 test / gibberish registrations (removed) and 2 sole proprietorships with implausible employee counts, such as a taxi business with 6,022 employees (count replaced by the median). `FL Law Firm L.L.C.` is kept and marked for manual verification.
+- **The data is far from Gaussian.** Q1 = Q3 = 1 employee, so IQR flags every business with 4+ employees, and 1.15% of records exceed the Mahalanobis chi-square(0.999) threshold instead of the expected 0.1%. The multivariate detectors therefore use a percentile threshold (top 0.5%).
+- **Detectors disagree.** Isolation Forest, Mahalanobis, KNN and K-Means share most of their flags; LOF finds a different set and changes almost completely with `n_neighbors` (Jaccard 0.01–0.24 against k = 35).
+- **Collective anomalies:** all 93,226 passive records share one date (9 June 2022), an administrative decision rather than separate exits. Anomalous registration months cluster in 2000–2004 (start of the register) and April 2020 (COVID-19 lockdown).
+- **Grubbs' test** on active businesses per 1,000 residents flags Partesh (the lowest density), a real value that is kept.
+- **Exploration:** 51.7% of businesses are active, 98.1% of active businesses are micro (0–9 employees), and 22.4% have at least one female owner. Companies survive much longer than sole proprietorships (10-year survival 0.96 vs 0.85), and registration period is more strongly associated with status (Cramér's V 0.35) than legal form (0.26).
+
+![Multivariate outlier detectors](outputs/part2/fig08_multivariate_methods.png)
+
+The tracked Part II outputs are 16 tables (`outputs/part2/01_...csv` to `16_...csv`) and 12 figures (`fig01_...png` to `fig12_...png`). The analysis dataset `data/processed/arbk_analysis.csv` is generated and ignored by Git.
+
 ## Generated deliverables
 
 The repository tracks the compact, report-ready Part I outputs:
@@ -107,6 +132,7 @@ python -m venv .venv
 
 python -m pip install -r requirements.txt
 python -m part1_preprocessing
+python -m part2_outliers_eda
 ```
 
 The pipeline uses a fixed random seed (`42`) for sampling and mutual-information estimation. Outputs are written relative to the repository root, so the module should be run from that directory.
@@ -119,12 +145,14 @@ data/
   external/               Municipality population input
   raw/                    ARBK source workbook (Git LFS)
   processed/              Generated datasets (ignored)
-outputs/part1/            Tracked report tables and figures
+outputs/part1/            Tracked Part I report tables and figures
+outputs/part2/            Tracked Part II report tables and figures
 part1_preprocessing/      Fourteen-stage preprocessing pipeline
+part2_outliers_eda/       Ten-stage outlier detection and exploration pipeline
 requirements.txt          Python dependencies
 ```
 
-Only Part I is currently implemented and documented in this repository. `outputs/part2/`, `outputs/part3/`, and `powerbi/` are reserved for later analysis and visualization work.
+Parts I and II are implemented and documented in this repository. `outputs/part3/` and `powerbi/` are reserved for the later visualization work.
 
 ## License
 
