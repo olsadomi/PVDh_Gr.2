@@ -1,0 +1,33 @@
+﻿Nr. i biznesit,Emri i biznesit,Lloji i biznesit,Nr. punëtorëve,owners_total,out_contextual,out_iforest,confirmed_error,needs_verification,error_type,verdict
+810356932,Trepça -Ndërrmarrje Në Administrim Të AKP N.SH.,Ndërmarrje shoqërore,9822,0,1,1,0,0,,LEGITIMATE -> kept
+810501107,Korporata Energjetike E Kosovës - KEK N.P.,Ndërmarrje publike,8843,0,1,1,0,0,,LEGITIMATE -> kept
+70559447,Auto Taxi Ilir Idrizi B.I.,Biznes individual,6022,1,1,0,1,0,Implausible employee count for sole proprietorship,ERROR -> corrected/removed
+811290808,Kosovo Energy Corporation J.S.C.-Korporata Energjetike E Kosovës Sh.a.-Energetska Korporacija Kosova D.D. SH.A.,Shoqëri aksionare,3942,0,1,1,0,0,,LEGITIMATE -> kept
+811607970,Holding Corporacy Emin Duraku SH.A. N.J AKM,Ndërmarrje tjera nën juridiksion të AKM,2683,0,1,1,0,0,,LEGITIMATE -> kept
+70112707,Sadjhdsjhdsfhds B.I.,Biznes individual,2333,0,1,1,1,0,Test/gibberish name,ERROR -> corrected/removed
+810413584,Elkos SH.P.K.,Shoqëri me përgjegjësi të kufizuara,2100,1,1,1,0,0,,LEGITIMATE -> kept
+810799364,Kompania Kosovare per Distribuim me Energji Elektrike SH.A.,Shoqëri aksionare,2000,0,1,1,0,0,,LEGITIMATE -> kept
+811288001,Telekomi I Kosovës SH.A.,Shoqëri aksionare,1770,0,1,1,0,0,,LEGITIMATE -> kept
+810670390,Viva Fresh SH.P.K.,Shoqëri me përgjegjësi të kufizuara,1600,1,1,1,0,0,,LEGITIMATE -> kept
+810849367,IQ-TO-Link Dega në Kosovë,Dega e Shoqërisë së Huaj,1356,1,1,0,0,0,,LEGITIMATE -> kept
+811278747,Trepça SH.A.,Shoqëri aksionare,1215,808,1,1,0,0,,LEGITIMATE -> kept
+812312495,FL Law Firm L.L.C.,Shoqëri me përgjegjësi të kufizuara,1000,1,1,0,0,1,,UNCERTAIN -> kept + verify
+810507444,Newco Ferronikeli Complex L.L.C.,Shoqëri me përgjegjësi të kufizuara,1000,0,1,1,0,0,,LEGITIMATE -> kept
+810258203,Feriz Halimi B.I.,Biznes individual,56,1,1,0,1,0,Implausible employee count for sole proprietorship,ERROR -> corrected/removed
+10010011,TestDemo2 SH.P.K.,Shoqëri me përgjegjësi të kufizuara,10,1,1,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70240408,Kkkkkkkkkghfhhgffffhfhhjhf B.I.,Biznes individual,7,0,1,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70241533,Sdfhjdsfhksdfksdfjklsfjkfjkjfdlkfjsfsd B.I.,Biznes individual,6,0,1,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70241548,Pppp N.SH.,Ndërmarrje shoqërore,5,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70110010,Djkfhjk B.I.,Biznes individual,4,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70188084,Fdgjlk;;ljhb O.K.,Ortakëri e kufizuar,4,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70112711,Pppp B.I.,Biznes individual,3,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70241529,Fghfhgjhgjhjhjkkjkjljkljkljlllll B.I.,Biznes individual,2,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70448568,Ezeeet E Jedfgdvdddd B.I.,Biznes individual,2,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+71106365,TestScanHIE B.I.,Biznes individual,1,1,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70151107,Fghhjk B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70188012,Xxxxx B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70188050,Rrrr B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+70110120,Wwww B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+80472862,PraD.P.T./ Lllllllll B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+811742031,Dfgdgdgg B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed
+811776882,Sdfgdsdsdsjhjshs B.I.,Biznes individual,1,0,0,0,1,0,Test/gibberish name,ERROR -> corrected/removed

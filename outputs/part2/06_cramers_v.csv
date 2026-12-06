@@ -1,0 +1,9 @@
+﻿,legal_form_group,status,section_code,region,size_class_final,gender_structure,registration_period,age_group
+legal_form_group,1.0,0.263,0.191,0.136,0.077,0.178,0.314,0.26
+status,0.263,1.0,0.281,0.067,0.016,0.199,0.354,0.311
+section_code,0.191,0.281,1.0,0.082,0.056,0.248,0.22,0.228
+region,0.136,0.067,0.082,1.0,0.015,0.046,0.056,0.04
+size_class_final,0.077,0.016,0.056,0.015,1.0,0.038,0.024,0.025
+gender_structure,0.178,0.199,0.248,0.046,0.038,1.0,0.245,0.233
+registration_period,0.314,0.354,0.22,0.056,0.024,0.245,1.0,0.635
+age_group,0.26,0.311,0.228,0.04,0.025,0.233,0.635,1.0
