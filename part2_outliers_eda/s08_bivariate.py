@@ -8,6 +8,7 @@
     (large differences = non-linear relation or influence of extremes). Covariance vs correlation: covariance
     depends on the units of the variables, correlation is scale-free.    
 8.3 Numeric x categorical: Kruskal-Wallis for lifespan by sector (+ epsilon squared).
+8.4 Female ownership by sector.
 """
 import matplotlib.pyplot as plt
 import numpy as np
@@ -18,6 +19,7 @@ from scipy import stats
 from common.columns import C
 from common.config import OUT_PART2
 from common.utils import save_csv, save_figure, show, step
+from common.values import Status
 
 CATEGORICAL = ["legal_form_group", "status", "section_code", "region", "size_class_final",
                "gender_structure", "registration_period", "age_group"]
@@ -86,3 +88,16 @@ def lifespan_by_sector(a):
     print(f"H={H:,.0f}, p={p:.1e}, epsilon^2={(H - len(groups) + 1) / (len(cl) - len(groups)):.3f}")
     t = cl.groupby(["section_code", "section_name"])["lifespan_closed_years"].agg(["count", "median", "mean"]).round(2)
     show(t[t["count"] >= 30].sort_values("median"))
+
+
+def female_ownership(a):
+    step("8.4 FEMALE OWNERSHIP BY SECTOR")
+    act = a[(a["status"] == Status.REGISTERED) & (a["owners_total"] > 0)]
+    f = act.groupby("section_name")["has_female_owner"].agg(["mean", "count"])
+    f = f[f["count"] >= 200].sort_values("mean")
+    show((f["mean"] * 100).round(1))
+    fig, ax = plt.subplots(figsize=(9, 6))
+    ax.barh(f.index.str[:45], f["mean"] * 100, color="#e34948")
+    ax.axvline(act["has_female_owner"].mean() * 100, ls="--", c="k", label="average"); ax.legend()
+    ax.set_xlabel("% of active businesses with >= 1 female owner"); ax.set_title("Female ownership by sector")
+    fig.tight_layout(); save_figure(fig, OUT_PART2 / "fig05_female_ownership_by_sector.png")
