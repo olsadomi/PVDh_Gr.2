@@ -7,6 +7,7 @@
 8.2 Numeric: Spearman (rank-based), because the distributions are highly skewed; compared with Pearson
     (large differences = non-linear relation or influence of extremes). Covariance vs correlation: covariance
     depends on the units of the variables, correlation is scale-free.    
+8.3 Numeric x categorical: Kruskal-Wallis for lifespan by sector (+ epsilon squared).
 """
 import matplotlib.pyplot as plt
 import numpy as np
@@ -75,3 +76,13 @@ def numeric(a):
     sns.heatmap(rho, annot=True, fmt=".2f", cmap="RdBu_r", center=0, ax=axes[0]); axes[0].set_title("Spearman rho")
     sns.heatmap(r, annot=True, fmt=".2f", cmap="RdBu_r", center=0, ax=axes[1]); axes[1].set_title("Pearson r (comparison)")
     fig.tight_layout(); save_figure(fig, OUT_PART2 / "fig04_correlation.png")
+
+
+def lifespan_by_sector(a):
+    step("8.3 BIVARIATE - KRUSKAL-WALLIS (lifespan x sector)")
+    cl = a.dropna(subset=["lifespan_closed_years"]); cl = cl[cl["section_code"] != "X"]
+    groups = [g["lifespan_closed_years"].values for _, g in cl.groupby("section_code") if len(g) >= 30]
+    H, p = stats.kruskal(*groups)
+    print(f"H={H:,.0f}, p={p:.1e}, epsilon^2={(H - len(groups) + 1) / (len(cl) - len(groups)):.3f}")
+    t = cl.groupby(["section_code", "section_name"])["lifespan_closed_years"].agg(["count", "median", "mean"]).round(2)
+    show(t[t["count"] >= 30].sort_values("median"))
