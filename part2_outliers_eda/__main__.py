@@ -3,7 +3,7 @@ import time
 
 from part2_outliers_eda import (s01_load, s02_univariate, s03_contextual, s04_multivariate, s05_name_rules,
                                 s06_false_detections, s07_summary_statistics, s08_bivariate,
-                                s09_multivariate_analysis)
+                                s09_multivariate_analysis, s10_export)
 
 def main():
     t0 = time.time()
@@ -27,6 +27,7 @@ def main():
     clusters = s09_multivariate_analysis.cluster_municipalities(analysis)
     s09_multivariate_analysis.pivot(analysis)
     s09_multivariate_analysis.similarity(analysis, clusters)
+    s10_export.export(analysis, clusters)
     print(f"\nDONE: PART II finished in {time.time() - t0:.0f} s")
 
 
