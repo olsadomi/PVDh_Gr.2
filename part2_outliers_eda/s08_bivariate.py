@@ -101,3 +101,7 @@ def female_ownership(a):
     ax.axvline(act["has_female_owner"].mean() * 100, ls="--", c="k", label="average"); ax.legend()
     ax.set_xlabel("% of active businesses with >= 1 female owner"); ax.set_title("Female ownership by sector")
     fig.tight_layout(); save_figure(fig, OUT_PART2 / "fig05_female_ownership_by_sector.png")
+
+
+def analyze(a):
+    categorical(a); numeric(a); lifespan_by_sector(a); female_ownership(a)
