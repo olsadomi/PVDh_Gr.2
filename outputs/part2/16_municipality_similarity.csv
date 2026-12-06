@@ -1,0 +1,704 @@
+﻿municipality 1,municipality 2,M11,M00,M10,M01,SMC,Jaccard,cosine (sector counts)
+Deçan,Dragash,5,11,4,1,0.762,0.5,0.969
+Deçan,Ferizaj,2,8,7,4,0.476,0.154,0.981
+Deçan,Fushë Kosovë,2,7,7,5,0.429,0.143,0.967
+Deçan,Gjakovë,3,7,6,5,0.476,0.214,0.977
+Deçan,Gjilan,2,6,7,6,0.381,0.133,0.976
+Deçan,Gllogoc,4,12,5,0,0.762,0.444,0.975
+Deçan,Graçanicë,4,7,5,5,0.524,0.286,0.967
+Deçan,Hani i Elezit,3,10,6,2,0.619,0.273,0.927
+Deçan,Istog,4,12,5,0,0.762,0.444,0.985
+Deçan,Junik,3,7,6,5,0.476,0.214,0.887
+Deçan,Kamenicë,6,11,3,1,0.81,0.6,0.992
+Deçan,Kaçanik,5,11,4,1,0.762,0.5,0.987
+Deçan,Klinë,5,11,4,1,0.762,0.5,0.996
+Deçan,Kllokot,3,9,6,3,0.571,0.25,0.933
+Deçan,Leposaviq,4,11,5,1,0.714,0.4,0.956
+Deçan,Lipjan,4,9,5,3,0.619,0.333,0.984
+Deçan,Malishevë,4,11,5,1,0.714,0.4,0.965
+Deçan,Mamushë,2,12,7,0,0.667,0.222,0.584
+Deçan,Mitrovicë,2,7,7,5,0.429,0.143,0.978
+Deçan,Mitrovicë Veriore,4,7,5,5,0.524,0.286,0.973
+Deçan,Novobërdë,4,11,5,1,0.714,0.4,0.917
+Deçan,Obiliq,4,10,5,2,0.667,0.364,0.983
+Deçan,Partesh,3,9,6,3,0.571,0.25,0.798
+Deçan,Pejë,3,7,6,5,0.476,0.214,0.982
+Deçan,Podujevë,4,11,5,1,0.714,0.4,0.995
+Deçan,Prishtinë,2,4,7,8,0.286,0.118,0.924
+Deçan,Prizren,1,6,8,6,0.333,0.067,0.971
+Deçan,Rahovec,5,9,4,3,0.667,0.417,0.993
+Deçan,Ranillug,3,9,6,3,0.571,0.25,0.885
+Deçan,Shtime,5,11,4,1,0.762,0.5,0.995
+Deçan,Shtërpcë,3,10,6,2,0.619,0.273,0.982
+Deçan,Skenderaj,3,12,6,0,0.714,0.333,0.98
+Deçan,Suharekë,5,10,4,2,0.714,0.455,0.987
+Deçan,Viti,7,9,2,3,0.762,0.583,0.994
+Deçan,Vushtrri,5,9,4,3,0.667,0.417,0.994
+Deçan,Zubin Potok,3,11,6,1,0.667,0.3,0.945
+Deçan,Zveçan,4,11,5,1,0.714,0.4,0.969
+Dragash,Ferizaj,3,12,3,3,0.714,0.333,0.978
+Dragash,Fushë Kosovë,2,10,4,5,0.571,0.182,0.95
+Dragash,Gjakovë,2,9,4,6,0.524,0.167,0.964
+Dragash,Gjilan,3,10,3,5,0.619,0.273,0.955
+Dragash,Gllogoc,2,13,4,2,0.714,0.25,0.919
+Dragash,Graçanicë,3,9,3,6,0.571,0.25,0.966
+Dragash,Hani i Elezit,2,12,4,3,0.667,0.222,0.909
+Dragash,Istog,3,14,3,1,0.81,0.429,0.94
+Dragash,Junik,2,9,4,6,0.524,0.167,0.848
+Dragash,Kamenicë,4,12,2,3,0.762,0.444,0.951
+Dragash,Kaçanik,3,12,3,3,0.714,0.333,0.976
+Dragash,Klinë,3,12,3,3,0.714,0.333,0.952
+Dragash,Kllokot,3,12,3,3,0.714,0.333,0.964
+Dragash,Leposaviq,3,13,3,2,0.762,0.375,0.903
+Dragash,Lipjan,2,10,4,5,0.571,0.182,0.946
+Dragash,Malishevë,2,12,4,3,0.667,0.222,0.905
+Dragash,Mamushë,2,15,4,0,0.81,0.333,0.513
+Dragash,Mitrovicë,2,10,4,5,0.571,0.182,0.956
+Dragash,Mitrovicë Veriore,4,10,2,5,0.667,0.364,0.966
+Dragash,Novobërdë,4,14,2,1,0.857,0.571,0.888
+Dragash,Obiliq,3,12,3,3,0.714,0.333,0.966
+Dragash,Partesh,3,12,3,3,0.714,0.333,0.862
+Dragash,Pejë,3,10,3,5,0.619,0.273,0.968
+Dragash,Podujevë,3,13,3,2,0.762,0.375,0.962
+Dragash,Prishtinë,1,6,5,9,0.333,0.067,0.895
+Dragash,Prizren,2,10,4,5,0.571,0.182,0.968
+Dragash,Rahovec,3,10,3,5,0.619,0.273,0.973
+Dragash,Ranillug,3,12,3,3,0.714,0.333,0.929
+Dragash,Shtime,3,12,3,3,0.714,0.333,0.971
+Dragash,Shtërpcë,3,13,3,2,0.762,0.375,0.953
+Dragash,Skenderaj,2,14,4,1,0.762,0.286,0.918
+Dragash,Suharekë,3,11,3,4,0.667,0.3,0.956
+Dragash,Viti,3,8,3,7,0.524,0.231,0.961
+Dragash,Vushtrri,3,10,3,5,0.619,0.273,0.969
+Dragash,Zubin Potok,1,12,5,3,0.619,0.111,0.883
+Dragash,Zveçan,2,12,4,3,0.667,0.222,0.923
+Ferizaj,Fushë Kosovë,1,9,5,6,0.476,0.083,0.988
+Ferizaj,Gjakovë,5,12,1,3,0.81,0.556,0.988
+Ferizaj,Gjilan,4,11,2,4,0.714,0.4,0.991
+Ferizaj,Gllogoc,1,12,5,3,0.619,0.111,0.958
+Ferizaj,Graçanicë,4,10,2,5,0.667,0.364,0.983
+Ferizaj,Hani i Elezit,2,12,4,3,0.667,0.222,0.928
+Ferizaj,Istog,2,13,4,2,0.714,0.25,0.94
+Ferizaj,Junik,2,9,4,6,0.524,0.167,0.834
+Ferizaj,Kamenicë,3,11,3,4,0.667,0.3,0.966
+Ferizaj,Kaçanik,3,12,3,3,0.714,0.333,0.993
+Ferizaj,Klinë,2,11,4,4,0.619,0.2,0.97
+Ferizaj,Kllokot,3,12,3,3,0.714,0.333,0.918
+Ferizaj,Leposaviq,2,12,4,3,0.667,0.222,0.913
+Ferizaj,Lipjan,3,11,3,4,0.667,0.3,0.984
+Ferizaj,Malishevë,1,11,5,4,0.571,0.1,0.944
+Ferizaj,Mamushë,1,14,5,1,0.714,0.143,0.445
+Ferizaj,Mitrovicë,5,13,1,2,0.857,0.625,0.992
+Ferizaj,Mitrovicë Veriore,6,12,0,3,0.857,0.667,0.989
+Ferizaj,Novobërdë,2,12,4,3,0.667,0.222,0.844
+Ferizaj,Obiliq,3,12,3,3,0.714,0.333,0.988
+Ferizaj,Partesh,3,12,3,3,0.714,0.333,0.78
+Ferizaj,Pejë,4,11,2,4,0.714,0.4,0.993
+Ferizaj,Podujevë,3,13,3,2,0.762,0.375,0.985
+Ferizaj,Prishtinë,0,5,6,10,0.238,0.0,0.948
+Ferizaj,Prizren,4,12,2,3,0.762,0.444,0.992
+Ferizaj,Rahovec,4,11,2,4,0.714,0.4,0.98
+Ferizaj,Ranillug,3,12,3,3,0.714,0.333,0.879
+Ferizaj,Shtime,3,12,3,3,0.714,0.333,0.986
+Ferizaj,Shtërpcë,2,12,4,3,0.667,0.222,0.944
+Ferizaj,Skenderaj,1,13,5,2,0.667,0.125,0.933
+Ferizaj,Suharekë,2,10,4,5,0.571,0.182,0.975
+Ferizaj,Viti,3,8,3,7,0.524,0.231,0.985
+Ferizaj,Vushtrri,3,10,3,5,0.619,0.273,0.991
+Ferizaj,Zubin Potok,1,12,5,3,0.619,0.111,0.9
+Ferizaj,Zveçan,2,12,4,3,0.667,0.222,0.928
+Fushë Kosovë,Gjakovë,1,7,6,7,0.381,0.071,0.966
+Fushë Kosovë,Gjilan,4,10,3,4,0.667,0.364,0.982
+Fushë Kosovë,Gllogoc,1,11,6,3,0.571,0.1,0.956
+Fushë Kosovë,Graçanicë,2,7,5,7,0.429,0.143,0.962
+Fushë Kosovë,Hani i Elezit,2,11,5,3,0.619,0.2,0.949
+Fushë Kosovë,Istog,1,11,6,3,0.571,0.1,0.925
+Fushë Kosovë,Junik,3,9,4,5,0.571,0.25,0.826
+Fushë Kosovë,Kamenicë,2,9,5,5,0.524,0.167,0.958
+Fushë Kosovë,Kaçanik,1,9,6,5,0.476,0.083,0.986
+Fushë Kosovë,Klinë,2,10,5,4,0.571,0.182,0.96
+Fushë Kosovë,Kllokot,1,9,6,5,0.476,0.083,0.876
+Fushë Kosovë,Leposaviq,1,10,6,4,0.524,0.091,0.886
+Fushë Kosovë,Lipjan,2,9,5,5,0.524,0.167,0.988
+Fushë Kosovë,Malishevë,2,11,5,3,0.619,0.2,0.936
+Fushë Kosovë,Mamushë,0,12,7,2,0.571,0.0,0.401
+Fushë Kosovë,Mitrovicë,2,9,5,5,0.524,0.167,0.995
+Fushë Kosovë,Mitrovicë Veriore,2,7,5,7,0.429,0.143,0.98
+Fushë Kosovë,Novobërdë,0,9,7,5,0.429,0.0,0.809
+Fushë Kosovë,Obiliq,2,10,5,4,0.571,0.182,0.983
+Fushë Kosovë,Partesh,0,8,7,6,0.381,0.0,0.716
+Fushë Kosovë,Pejë,3,9,4,5,0.571,0.25,0.982
+Fushë Kosovë,Podujevë,1,10,6,4,0.524,0.091,0.975
+Fushë Kosovë,Prishtinë,5,9,2,5,0.667,0.417,0.962
+Fushë Kosovë,Prizren,2,9,5,5,0.524,0.167,0.975
+Fushë Kosovë,Rahovec,0,6,7,8,0.286,0.0,0.952
+Fushë Kosovë,Ranillug,1,9,6,5,0.476,0.083,0.83
+Fushë Kosovë,Shtime,1,9,6,5,0.476,0.083,0.968
+Fushë Kosovë,Shtërpcë,1,10,6,4,0.524,0.091,0.925
+Fushë Kosovë,Skenderaj,1,12,6,2,0.619,0.111,0.929
+Fushë Kosovë,Suharekë,2,9,5,5,0.524,0.167,0.957
+Fushë Kosovë,Viti,3,7,4,7,0.476,0.214,0.97
+Fushë Kosovë,Vushtrri,3,9,4,5,0.571,0.25,0.987
+Fushë Kosovë,Zubin Potok,0,10,7,4,0.476,0.0,0.882
+Fushë Kosovë,Zveçan,0,9,7,5,0.429,0.0,0.899
+Gjakovë,Gjilan,5,10,3,3,0.714,0.455,0.993
+Gjakovë,Gllogoc,1,10,7,3,0.524,0.091,0.947
+Gjakovë,Graçanicë,6,10,2,3,0.762,0.545,0.989
+Gjakovë,Hani i Elezit,2,10,6,3,0.571,0.182,0.883
+Gjakovë,Istog,1,10,7,3,0.524,0.091,0.936
+Gjakovë,Junik,4,9,4,4,0.619,0.333,0.844
+Gjakovë,Kamenicë,3,9,5,4,0.571,0.25,0.956
+Gjakovë,Kaçanik,4,11,4,2,0.714,0.4,0.976
+Gjakovë,Klinë,2,9,6,4,0.524,0.167,0.967
+Gjakovë,Kllokot,4,11,4,2,0.714,0.4,0.918
+Gjakovë,Leposaviq,3,11,5,2,0.667,0.3,0.926
+Gjakovë,Lipjan,3,9,5,4,0.571,0.25,0.967
+Gjakovë,Malishevë,1,9,7,4,0.476,0.083,0.938
+Gjakovë,Mamushë,1,12,7,1,0.619,0.111,0.465
+Gjakovë,Mitrovicë,5,11,3,2,0.762,0.5,0.981
+Gjakovë,Mitrovicë Veriore,6,10,2,3,0.762,0.545,0.988
+Gjakovë,Novobërdë,3,11,5,2,0.667,0.3,0.852
+Gjakovë,Obiliq,3,10,5,3,0.619,0.273,0.97
+Gjakovë,Partesh,3,10,5,3,0.619,0.273,0.79
+Gjakovë,Pejë,6,11,2,2,0.81,0.6,0.994
+Gjakovë,Podujevë,2,10,6,3,0.571,0.182,0.979
+Gjakovë,Prishtinë,1,4,7,9,0.238,0.059,0.943
+Gjakovë,Prizren,5,11,3,2,0.762,0.5,0.996
+Gjakovë,Rahovec,5,10,3,3,0.714,0.455,0.986
+Gjakovë,Ranillug,3,10,5,3,0.619,0.273,0.897
+Gjakovë,Shtime,3,10,5,3,0.619,0.273,0.978
+Gjakovë,Shtërpcë,3,11,5,2,0.667,0.3,0.95
+Gjakovë,Skenderaj,0,10,8,3,0.476,0.0,0.926
+Gjakovë,Suharekë,4,10,4,3,0.667,0.364,0.971
+Gjakovë,Viti,4,7,4,6,0.524,0.286,0.973
+Gjakovë,Vushtrri,4,9,4,4,0.619,0.333,0.979
+Gjakovë,Zubin Potok,3,12,5,1,0.714,0.333,0.912
+Gjakovë,Zveçan,4,12,4,1,0.762,0.444,0.942
+Gjilan,Gllogoc,0,9,8,4,0.429,0.0,0.955
+Gjilan,Graçanicë,4,8,4,5,0.571,0.308,0.991
+Gjilan,Hani i Elezit,2,10,6,3,0.571,0.182,0.892
+Gjilan,Istog,1,10,7,3,0.524,0.091,0.93
+Gjilan,Junik,4,9,4,4,0.619,0.333,0.824
+Gjilan,Kamenicë,2,8,6,5,0.476,0.154,0.96
+Gjilan,Kaçanik,2,9,6,4,0.524,0.167,0.98
+Gjilan,Klinë,1,8,7,5,0.429,0.077,0.968
+Gjilan,Kllokot,3,10,5,3,0.619,0.273,0.897
+Gjilan,Leposaviq,3,11,5,2,0.667,0.3,0.929
+Gjilan,Lipjan,2,8,6,5,0.476,0.154,0.981
+Gjilan,Malishevë,0,8,8,5,0.381,0.0,0.943
+Gjilan,Mamushë,1,12,7,1,0.619,0.111,0.436
+Gjilan,Mitrovicë,3,9,5,4,0.571,0.25,0.992
+Gjilan,Mitrovicë Veriore,5,9,3,4,0.667,0.417,0.989
+Gjilan,Novobërdë,2,10,6,3,0.571,0.182,0.835
+Gjilan,Obiliq,3,10,5,3,0.619,0.273,0.981
+Gjilan,Partesh,3,10,5,3,0.619,0.273,0.739
+Gjilan,Pejë,6,11,2,2,0.81,0.6,0.996
+Gjilan,Podujevë,2,10,6,3,0.571,0.182,0.986
+Gjilan,Prishtinë,3,6,5,7,0.429,0.2,0.961
+Gjilan,Prizren,6,12,2,1,0.857,0.667,0.996
+Gjilan,Rahovec,3,8,5,5,0.524,0.231,0.979
+Gjilan,Ranillug,2,9,6,4,0.524,0.167,0.866
+Gjilan,Shtime,1,8,7,5,0.429,0.077,0.976
+Gjilan,Shtërpcë,3,11,5,2,0.667,0.3,0.946
+Gjilan,Skenderaj,0,10,8,3,0.476,0.0,0.928
+Gjilan,Suharekë,3,9,5,4,0.571,0.25,0.966
+Gjilan,Viti,3,6,5,7,0.429,0.2,0.978
+Gjilan,Vushtrri,3,8,5,5,0.524,0.231,0.986
+Gjilan,Zubin Potok,1,10,7,3,0.524,0.091,0.923
+Gjilan,Zveçan,2,10,6,3,0.571,0.182,0.941
+Gllogoc,Graçanicë,1,9,3,8,0.476,0.083,0.921
+Gllogoc,Hani i Elezit,2,14,2,3,0.762,0.286,0.939
+Gllogoc,Istog,3,16,1,1,0.905,0.6,0.956
+Gllogoc,Junik,2,11,2,6,0.619,0.2,0.889
+Gllogoc,Kamenicë,3,13,1,4,0.762,0.375,0.96
+Gllogoc,Kaçanik,3,14,1,3,0.81,0.429,0.973
+Gllogoc,Klinë,3,14,1,3,0.81,0.429,0.983
+Gllogoc,Kllokot,2,13,2,4,0.714,0.25,0.86
+Gllogoc,Leposaviq,1,13,3,4,0.667,0.125,0.901
+Gllogoc,Lipjan,4,14,0,3,0.857,0.571,0.984
+Gllogoc,Malishevë,3,15,1,2,0.857,0.5,0.997
+Gllogoc,Mamushë,1,16,3,1,0.81,0.2,0.486
+Gllogoc,Mitrovicë,2,12,2,5,0.667,0.222,0.961
+Gllogoc,Mitrovicë Veriore,2,10,2,7,0.571,0.182,0.929
+Gllogoc,Novobërdë,1,13,3,4,0.667,0.125,0.841
+Gllogoc,Obiliq,3,14,1,3,0.81,0.429,0.953
+Gllogoc,Partesh,1,12,3,5,0.619,0.111,0.704
+Gllogoc,Pejë,1,10,3,7,0.524,0.091,0.95
+Gllogoc,Podujevë,3,15,1,2,0.857,0.5,0.976
+Gllogoc,Prishtinë,0,7,4,10,0.333,0.0,0.906
+Gllogoc,Prizren,0,10,4,7,0.476,0.0,0.937
+Gllogoc,Rahovec,2,11,2,6,0.619,0.2,0.961
+Gllogoc,Ranillug,1,12,3,5,0.619,0.111,0.795
+Gllogoc,Shtime,3,14,1,3,0.81,0.429,0.983
+Gllogoc,Shtërpcë,1,13,3,4,0.667,0.125,0.929
+Gllogoc,Skenderaj,3,17,1,0,0.952,0.75,0.977
+Gllogoc,Suharekë,3,13,1,4,0.762,0.375,0.985
+Gllogoc,Viti,4,11,0,6,0.714,0.4,0.985
+Gllogoc,Vushtrri,4,13,0,4,0.81,0.5,0.973
+Gllogoc,Zubin Potok,2,15,2,2,0.81,0.333,0.897
+Gllogoc,Zveçan,2,14,2,3,0.762,0.286,0.917
+Graçanicë,Hani i Elezit,1,8,8,4,0.429,0.077,0.856
+Graçanicë,Istog,1,9,8,3,0.476,0.083,0.919
+Graçanicë,Junik,2,6,7,6,0.381,0.133,0.805
+Graçanicë,Kamenicë,2,7,7,5,0.429,0.143,0.949
+Graçanicë,Kaçanik,3,9,6,3,0.571,0.25,0.966
+Graçanicë,Klinë,1,7,8,5,0.381,0.071,0.952
+Graçanicë,Kllokot,4,10,5,2,0.667,0.364,0.927
+Graçanicë,Leposaviq,2,9,7,3,0.524,0.167,0.936
+Graçanicë,Lipjan,3,8,6,4,0.524,0.231,0.956
+Graçanicë,Malishevë,0,7,9,5,0.333,0.0,0.908
+Graçanicë,Mamushë,1,11,8,1,0.571,0.1,0.464
+Graçanicë,Mitrovicë,4,9,5,3,0.619,0.333,0.976
+Graçanicë,Mitrovicë Veriore,6,9,3,3,0.714,0.5,0.988
+Graçanicë,Novobërdë,3,10,6,2,0.619,0.273,0.856
+Graçanicë,Obiliq,3,9,6,3,0.571,0.25,0.972
+Graçanicë,Partesh,3,9,6,3,0.571,0.25,0.774
+Graçanicë,Pejë,5,9,4,3,0.667,0.417,0.991
+Graçanicë,Podujevë,2,9,7,3,0.524,0.167,0.973
+Graçanicë,Prishtinë,4,6,5,6,0.476,0.267,0.948
+Graçanicë,Prizren,4,9,5,3,0.619,0.333,0.994
+Graçanicë,Rahovec,5,9,4,3,0.667,0.417,0.978
+Graçanicë,Ranillug,4,10,5,2,0.667,0.364,0.907
+Graçanicë,Shtime,2,8,7,4,0.476,0.154,0.962
+Graçanicë,Shtërpcë,2,9,7,3,0.524,0.167,0.953
+Graçanicë,Skenderaj,0,9,9,3,0.429,0.0,0.904
+Graçanicë,Suharekë,4,9,5,3,0.619,0.333,0.95
+Graçanicë,Viti,4,6,5,6,0.476,0.267,0.962
+Graçanicë,Vushtrri,4,8,5,4,0.571,0.308,0.973
+Graçanicë,Zubin Potok,2,10,7,2,0.571,0.182,0.925
+Graçanicë,Zveçan,3,10,6,2,0.619,0.273,0.947
+Hani i Elezit,Istog,2,14,3,2,0.762,0.286,0.918
+Hani i Elezit,Junik,4,12,1,4,0.762,0.444,0.862
+Hani i Elezit,Kamenicë,3,12,2,4,0.714,0.333,0.925
+Hani i Elezit,Kaçanik,4,14,1,2,0.857,0.571,0.953
+Hani i Elezit,Klinë,3,13,2,3,0.762,0.375,0.932
+Hani i Elezit,Kllokot,2,12,3,4,0.667,0.222,0.835
+Hani i Elezit,Leposaviq,1,12,4,4,0.619,0.111,0.798
+Hani i Elezit,Lipjan,3,12,2,4,0.714,0.333,0.948
+Hani i Elezit,Malishevë,3,14,2,2,0.81,0.429,0.922
+Hani i Elezit,Mamushë,0,14,5,2,0.667,0.0,0.43
+Hani i Elezit,Mitrovicë,2,11,3,5,0.619,0.2,0.931
+Hani i Elezit,Mitrovicë Veriore,2,9,3,7,0.524,0.167,0.9
+Hani i Elezit,Novobërdë,2,13,3,3,0.714,0.25,0.795
+Hani i Elezit,Obiliq,1,11,4,5,0.571,0.1,0.927
+Hani i Elezit,Partesh,1,11,4,5,0.571,0.1,0.706
+Hani i Elezit,Pejë,1,9,4,7,0.476,0.083,0.905
+Hani i Elezit,Podujevë,2,13,3,3,0.714,0.25,0.92
+Hani i Elezit,Prishtinë,1,7,4,9,0.381,0.071,0.868
+Hani i Elezit,Prizren,1,10,4,6,0.524,0.091,0.884
+Hani i Elezit,Rahovec,3,11,2,5,0.667,0.3,0.891
+Hani i Elezit,Ranillug,1,11,4,5,0.571,0.1,0.773
+Hani i Elezit,Shtime,3,13,2,3,0.762,0.375,0.935
+Hani i Elezit,Shtërpcë,3,14,2,2,0.81,0.429,0.875
+Hani i Elezit,Skenderaj,2,15,3,1,0.81,0.333,0.93
+Hani i Elezit,Suharekë,1,10,4,6,0.524,0.091,0.93
+Hani i Elezit,Viti,3,9,2,7,0.571,0.25,0.928
+Hani i Elezit,Vushtrri,2,10,3,6,0.571,0.182,0.939
+Hani i Elezit,Zubin Potok,1,13,4,3,0.667,0.125,0.789
+Hani i Elezit,Zveçan,1,12,4,4,0.619,0.111,0.819
+Istog,Junik,2,11,2,6,0.619,0.2,0.922
+Istog,Kamenicë,4,14,0,3,0.857,0.571,0.984
+Istog,Kaçanik,3,14,1,3,0.81,0.429,0.955
+Istog,Klinë,3,14,1,3,0.81,0.429,0.988
+Istog,Kllokot,2,13,2,4,0.714,0.25,0.931
+Istog,Leposaviq,2,14,2,3,0.762,0.286,0.949
+Istog,Lipjan,3,13,1,4,0.762,0.375,0.953
+Istog,Malishevë,3,15,1,2,0.857,0.5,0.95
+Istog,Mamushë,2,17,2,0,0.905,0.5,0.691
+Istog,Mitrovicë,1,11,3,6,0.571,0.1,0.936
+Istog,Mitrovicë Veriore,3,11,1,6,0.667,0.3,0.932
+Istog,Novobërdë,2,14,2,3,0.762,0.286,0.956
+Istog,Obiliq,3,14,1,3,0.81,0.429,0.948
+Istog,Partesh,2,13,2,4,0.714,0.25,0.813
+Istog,Pejë,1,10,3,7,0.524,0.091,0.942
+Istog,Podujevë,4,16,0,1,0.952,0.8,0.968
+Istog,Prishtinë,0,7,4,10,0.333,0.0,0.878
+Istog,Prizren,1,11,3,6,0.571,0.1,0.921
+Istog,Rahovec,3,12,1,5,0.714,0.333,0.972
+Istog,Ranillug,2,13,2,4,0.714,0.25,0.873
+Istog,Shtime,4,15,0,2,0.905,0.667,0.973
+Istog,Shtërpcë,2,14,2,3,0.762,0.286,0.983
+Istog,Skenderaj,3,17,1,0,0.952,0.75,0.992
+Istog,Suharekë,3,13,1,4,0.762,0.375,0.971
+Istog,Viti,4,11,0,6,0.714,0.4,0.97
+Istog,Vushtrri,4,13,0,4,0.81,0.5,0.967
+Istog,Zubin Potok,1,14,3,3,0.714,0.143,0.936
+Istog,Zveçan,2,14,2,3,0.762,0.286,0.963
+Junik,Kamenicë,3,9,5,4,0.571,0.25,0.859
+Junik,Kaçanik,3,10,5,3,0.619,0.273,0.859
+Junik,Klinë,3,10,5,3,0.619,0.273,0.909
+Junik,Kllokot,3,10,5,3,0.619,0.273,0.876
+Junik,Leposaviq,2,10,6,3,0.571,0.182,0.799
+Junik,Lipjan,3,9,5,4,0.571,0.25,0.847
+Junik,Malishevë,4,12,4,1,0.762,0.444,0.897
+Junik,Mamushë,1,12,7,1,0.619,0.111,0.61
+Junik,Mitrovicë,3,9,5,4,0.571,0.25,0.822
+Junik,Mitrovicë Veriore,4,8,4,5,0.571,0.308,0.813
+Junik,Novobërdë,3,11,5,2,0.667,0.3,0.881
+Junik,Obiliq,1,8,7,5,0.429,0.077,0.809
+Junik,Partesh,3,10,5,3,0.619,0.273,0.781
+Junik,Pejë,4,9,4,4,0.619,0.333,0.84
+Junik,Podujevë,2,10,6,3,0.571,0.182,0.855
+Junik,Prishtinë,3,6,5,7,0.429,0.2,0.783
+Junik,Prizren,3,9,5,4,0.571,0.25,0.815
+Junik,Rahovec,4,9,4,4,0.619,0.333,0.88
+Junik,Ranillug,3,10,5,3,0.619,0.273,0.823
+Junik,Shtime,3,10,5,3,0.619,0.273,0.882
+Junik,Shtërpcë,4,12,4,1,0.762,0.444,0.895
+Junik,Skenderaj,2,12,6,1,0.667,0.222,0.924
+Junik,Suharekë,3,9,5,4,0.571,0.25,0.906
+Junik,Viti,4,7,4,6,0.524,0.286,0.869
+Junik,Vushtrri,4,9,4,4,0.619,0.333,0.858
+Junik,Zubin Potok,2,11,6,2,0.619,0.2,0.784
+Junik,Zveçan,2,10,6,3,0.571,0.182,0.83
+Kamenicë,Kaçanik,4,12,3,2,0.762,0.444,0.976
+Kamenicë,Klinë,6,14,1,0,0.952,0.857,0.989
+Kamenicë,Kllokot,3,11,4,3,0.667,0.3,0.911
+Kamenicë,Leposaviq,4,13,3,1,0.81,0.5,0.966
+Kamenicë,Lipjan,4,11,3,3,0.714,0.4,0.979
+Kamenicë,Malishevë,4,13,3,1,0.81,0.5,0.947
+Kamenicë,Mamushë,2,14,5,0,0.762,0.286,0.622
+Kamenicë,Mitrovicë,2,9,5,5,0.524,0.167,0.97
+Kamenicë,Mitrovicë Veriore,4,9,3,5,0.619,0.333,0.963
+Kamenicë,Novobërdë,3,12,4,2,0.714,0.333,0.921
+Kamenicë,Obiliq,3,11,4,3,0.667,0.3,0.984
+Kamenicë,Partesh,2,10,5,4,0.571,0.182,0.769
+Kamenicë,Pejë,2,8,5,6,0.476,0.154,0.968
+Kamenicë,Podujevë,4,13,3,1,0.81,0.5,0.99
+Kamenicë,Prishtinë,0,4,7,10,0.19,0.0,0.905
+Kamenicë,Prizren,1,8,6,6,0.429,0.077,0.952
+Kamenicë,Rahovec,5,11,2,3,0.762,0.5,0.977
+Kamenicë,Ranillug,3,11,4,3,0.667,0.3,0.858
+Kamenicë,Shtime,6,14,1,0,0.952,0.857,0.982
+Kamenicë,Shtërpcë,3,12,4,2,0.714,0.333,0.98
+Kamenicë,Skenderaj,3,14,4,0,0.81,0.429,0.979
+Kamenicë,Suharekë,5,12,2,2,0.81,0.556,0.965
+Kamenicë,Viti,5,9,2,5,0.667,0.417,0.983
+Kamenicë,Vushtrri,4,10,3,4,0.667,0.364,0.989
+Kamenicë,Zubin Potok,2,12,5,2,0.667,0.222,0.959
+Kamenicë,Zveçan,3,12,4,2,0.714,0.333,0.973
+Kaçanik,Klinë,3,12,3,3,0.714,0.333,0.982
+Kaçanik,Kllokot,3,12,3,3,0.714,0.333,0.912
+Kaçanik,Leposaviq,2,12,4,3,0.667,0.222,0.912
+Kaçanik,Lipjan,3,11,3,4,0.667,0.3,0.992
+Kaçanik,Malishevë,3,13,3,2,0.762,0.375,0.96
+Kaçanik,Mamushë,1,14,5,1,0.714,0.143,0.465
+Kaçanik,Mitrovicë,3,11,3,4,0.667,0.3,0.99
+Kaçanik,Mitrovicë Veriore,3,9,3,6,0.571,0.25,0.977
+Kaçanik,Novobërdë,3,13,3,2,0.762,0.375,0.858
+Kaçanik,Obiliq,3,12,3,3,0.714,0.333,0.989
+Kaçanik,Partesh,2,11,4,4,0.619,0.2,0.768
+Kaçanik,Pejë,3,10,3,5,0.619,0.273,0.986
+Kaçanik,Podujevë,3,13,3,2,0.762,0.375,0.99
+Kaçanik,Prishtinë,0,5,6,10,0.238,0.0,0.931
+Kaçanik,Prizren,2,10,4,5,0.571,0.182,0.978
+Kaçanik,Rahovec,4,11,2,4,0.714,0.4,0.978
+Kaçanik,Ranillug,2,11,4,4,0.619,0.2,0.869
+Kaçanik,Shtime,4,13,2,2,0.81,0.5,0.992
+Kaçanik,Shtërpcë,3,13,3,2,0.762,0.375,0.951
+Kaçanik,Skenderaj,2,14,4,1,0.762,0.286,0.956
+Kaçanik,Suharekë,3,11,3,4,0.667,0.3,0.979
+Kaçanik,Viti,5,10,1,5,0.714,0.455,0.988
+Kaçanik,Vushtrri,4,11,2,4,0.714,0.4,0.994
+Kaçanik,Zubin Potok,2,13,4,2,0.714,0.25,0.903
+Kaçanik,Zveçan,3,13,3,2,0.762,0.375,0.929
+Klinë,Kllokot,2,11,4,4,0.619,0.2,0.918
+Klinë,Leposaviq,3,13,3,2,0.762,0.375,0.948
+Klinë,Lipjan,4,12,2,3,0.762,0.444,0.984
+Klinë,Malishevë,4,14,2,1,0.857,0.571,0.977
+Klinë,Mamushë,1,14,5,1,0.714,0.143,0.583
+Klinë,Mitrovicë,2,10,4,5,0.571,0.182,0.97
+Klinë,Mitrovicë Veriore,3,9,3,6,0.571,0.25,0.958
+Klinë,Novobërdë,2,12,4,3,0.667,0.222,0.915
+Klinë,Obiliq,2,11,4,4,0.619,0.2,0.971
+Klinë,Partesh,1,10,5,5,0.524,0.091,0.769
+Klinë,Pejë,1,8,5,7,0.429,0.077,0.973
+Klinë,Podujevë,3,13,3,2,0.762,0.375,0.99
+Klinë,Prishtinë,0,5,6,10,0.238,0.0,0.915
+Klinë,Prizren,0,8,6,7,0.381,0.0,0.957
+Klinë,Rahovec,4,11,2,4,0.714,0.4,0.987
+Klinë,Ranillug,2,11,4,4,0.619,0.2,0.872
+Klinë,Shtime,5,14,1,1,0.905,0.714,0.992
+Klinë,Shtërpcë,2,12,4,3,0.667,0.222,0.979
+Klinë,Skenderaj,3,15,3,0,0.857,0.5,0.99
+Klinë,Suharekë,4,12,2,3,0.762,0.444,0.987
+Klinë,Viti,4,9,2,6,0.619,0.333,0.989
+Klinë,Vushtrri,3,10,3,5,0.619,0.273,0.987
+Klinë,Zubin Potok,2,13,4,2,0.714,0.25,0.941
+Klinë,Zveçan,2,12,4,3,0.667,0.222,0.962
+Kllokot,Leposaviq,2,12,4,3,0.667,0.222,0.893
+Kllokot,Lipjan,4,12,2,3,0.762,0.444,0.876
+Kllokot,Malishevë,1,11,5,4,0.571,0.1,0.853
+Kllokot,Mamushë,2,15,4,0,0.81,0.333,0.637
+Kllokot,Mitrovicë,3,11,3,4,0.667,0.3,0.883
+Kllokot,Mitrovicë Veriore,4,10,2,5,0.667,0.364,0.912
+Kllokot,Novobërdë,3,13,3,2,0.762,0.375,0.942
+Kllokot,Obiliq,3,12,3,3,0.714,0.333,0.9
+Kllokot,Partesh,3,12,3,3,0.714,0.333,0.9
+Kllokot,Pejë,3,10,3,5,0.619,0.273,0.915
+Kllokot,Podujevë,2,12,4,3,0.667,0.222,0.907
+Kllokot,Prishtinë,1,6,5,9,0.333,0.067,0.846
+Kllokot,Prizren,2,10,4,5,0.571,0.182,0.912
+Kllokot,Rahovec,4,11,2,4,0.714,0.4,0.948
+Kllokot,Ranillug,4,13,2,2,0.81,0.5,0.964
+Kllokot,Shtime,3,12,3,3,0.714,0.333,0.922
+Kllokot,Shtërpcë,4,14,2,1,0.857,0.571,0.953
+Kllokot,Skenderaj,1,13,5,2,0.667,0.125,0.893
+Kllokot,Suharekë,4,12,2,3,0.762,0.444,0.924
+Kllokot,Viti,3,8,3,7,0.524,0.231,0.914
+Kllokot,Vushtrri,3,10,3,5,0.619,0.273,0.913
+Kllokot,Zubin Potok,2,13,4,2,0.714,0.25,0.867
+Kllokot,Zveçan,3,13,3,2,0.762,0.375,0.916
+Leposaviq,Lipjan,2,11,3,5,0.619,0.2,0.921
+Leposaviq,Malishevë,2,13,3,3,0.714,0.25,0.892
+Leposaviq,Mamushë,2,16,3,0,0.857,0.4,0.697
+Leposaviq,Mitrovicë,1,10,4,6,0.524,0.091,0.916
+Leposaviq,Mitrovicë Veriore,3,10,2,6,0.619,0.273,0.923
+Leposaviq,Novobërdë,3,14,2,2,0.81,0.429,0.933
+Leposaviq,Obiliq,3,13,2,3,0.762,0.375,0.941
+Leposaviq,Partesh,2,12,3,4,0.667,0.222,0.746
+Leposaviq,Pejë,3,11,2,5,0.667,0.3,0.931
+Leposaviq,Podujevë,3,14,2,2,0.81,0.429,0.956
+Leposaviq,Prishtinë,0,6,5,10,0.286,0.0,0.857
+Leposaviq,Prizren,2,11,3,5,0.619,0.2,0.92
+Leposaviq,Rahovec,4,12,1,4,0.762,0.444,0.957
+Leposaviq,Ranillug,2,12,3,4,0.667,0.222,0.844
+Leposaviq,Shtime,3,13,2,3,0.762,0.375,0.935
+Leposaviq,Shtërpcë,3,14,2,2,0.81,0.429,0.973
+Leposaviq,Skenderaj,1,14,4,2,0.714,0.143,0.934
+Leposaviq,Suharekë,3,12,2,4,0.714,0.333,0.914
+Leposaviq,Viti,4,10,1,6,0.667,0.364,0.943
+Leposaviq,Vushtrri,3,11,2,5,0.667,0.3,0.941
+Leposaviq,Zubin Potok,3,15,2,1,0.857,0.5,0.996
+Leposaviq,Zveçan,4,15,1,1,0.905,0.667,0.997
+Lipjan,Malishevë,3,12,4,2,0.714,0.333,0.971
+Lipjan,Mamushë,1,13,6,1,0.667,0.125,0.465
+Lipjan,Mitrovicë,4,11,3,3,0.714,0.4,0.992
+Lipjan,Mitrovicë Veriore,4,9,3,5,0.619,0.333,0.968
+Lipjan,Novobërdë,1,10,6,4,0.524,0.091,0.842
+Lipjan,Obiliq,4,12,3,2,0.762,0.444,0.988
+Lipjan,Partesh,1,9,6,5,0.476,0.083,0.706
+Lipjan,Pejë,2,8,5,6,0.476,0.154,0.979
+Lipjan,Podujevë,4,13,3,1,0.81,0.5,0.992
+Lipjan,Prishtinë,1,5,6,9,0.286,0.062,0.936
+Lipjan,Prizren,1,8,6,6,0.429,0.077,0.968
+Lipjan,Rahovec,4,10,3,4,0.667,0.364,0.969
+Lipjan,Ranillug,2,10,5,4,0.571,0.182,0.825
+Lipjan,Shtime,4,12,3,2,0.762,0.444,0.987
+Lipjan,Shtërpcë,2,11,5,3,0.619,0.2,0.945
+Lipjan,Skenderaj,3,14,4,0,0.81,0.429,0.964
+Lipjan,Suharekë,4,11,3,3,0.714,0.4,0.975
+Lipjan,Viti,5,9,2,5,0.667,0.417,0.989
+Lipjan,Vushtrri,5,11,2,3,0.762,0.5,0.994
+Lipjan,Zubin Potok,3,13,4,1,0.762,0.375,0.92
+Lipjan,Zveçan,3,12,4,2,0.714,0.333,0.932
+Malishevë,Mamushë,1,15,4,1,0.762,0.167,0.487
+Malishevë,Mitrovicë,2,11,3,5,0.619,0.2,0.944
+Malishevë,Mitrovicë Veriore,2,9,3,7,0.524,0.167,0.91
+Malishevë,Novobërdë,2,13,3,3,0.714,0.25,0.839
+Malishevë,Obiliq,2,12,3,4,0.667,0.222,0.934
+Malishevë,Partesh,1,11,4,5,0.571,0.1,0.694
+Malishevë,Pejë,1,9,4,7,0.476,0.083,0.936
+Malishevë,Podujevë,3,14,2,2,0.81,0.429,0.965
+Malishevë,Prishtinë,1,7,4,9,0.381,0.071,0.89
+Malishevë,Prizren,0,9,5,7,0.429,0.0,0.923
+Malishevë,Rahovec,3,11,2,5,0.667,0.3,0.956
+Malishevë,Ranillug,2,12,3,4,0.667,0.222,0.793
+Malishevë,Shtime,4,14,1,2,0.857,0.571,0.976
+Malishevë,Shtërpcë,2,13,3,3,0.714,0.25,0.921
+Malishevë,Skenderaj,3,16,2,0,0.905,0.6,0.973
+Malishevë,Suharekë,2,11,3,5,0.619,0.2,0.983
+Malishevë,Viti,5,11,0,5,0.762,0.5,0.976
+Malishevë,Vushtrri,4,12,1,4,0.762,0.444,0.958
+Malishevë,Zubin Potok,2,14,3,2,0.762,0.286,0.889
+Malishevë,Zveçan,2,13,3,3,0.714,0.25,0.909
+Mamushë,Mitrovicë,0,12,2,7,0.571,0.0,0.43
+Mamushë,Mitrovicë Veriore,2,12,0,7,0.667,0.222,0.467
+Mamushë,Novobërdë,2,16,0,3,0.857,0.4,0.826
+Mamushë,Obiliq,2,15,0,4,0.81,0.333,0.498
+Mamushë,Partesh,2,15,0,4,0.81,0.333,0.649
+Mamushë,Pejë,1,12,1,7,0.619,0.111,0.465
+Mamushë,Podujevë,2,16,0,3,0.857,0.4,0.532
+Mamushë,Prishtinë,0,9,2,10,0.429,0.0,0.372
+Mamushë,Prizren,1,13,1,6,0.667,0.125,0.43
+Mamushë,Rahovec,2,13,0,6,0.714,0.25,0.572
+Mamushë,Ranillug,2,15,0,4,0.81,0.333,0.56
+Mamushë,Shtime,2,15,0,4,0.81,0.333,0.53
+Mamushë,Shtërpcë,2,16,0,3,0.857,0.4,0.677
+Mamushë,Skenderaj,1,17,1,2,0.857,0.25,0.644
+Mamushë,Suharekë,2,14,0,5,0.762,0.286,0.529
+Mamushë,Viti,2,11,0,8,0.619,0.2,0.537
+Mamushë,Vushtrri,2,13,0,6,0.714,0.25,0.518
+Mamushë,Zubin Potok,1,16,1,3,0.81,0.2,0.674
+Mamushë,Zveçan,2,16,0,3,0.857,0.4,0.69
+Mitrovicë,Mitrovicë Veriore,5,10,2,4,0.714,0.455,0.989
+Mitrovicë,Novobërdë,1,10,6,4,0.524,0.091,0.828
+Mitrovicë,Obiliq,3,11,4,3,0.667,0.3,0.991
+Mitrovicë,Partesh,2,10,5,4,0.571,0.182,0.726
+Mitrovicë,Pejë,5,11,2,3,0.762,0.5,0.993
+Mitrovicë,Podujevë,2,11,5,3,0.619,0.2,0.987
+Mitrovicë,Prishtinë,1,5,6,9,0.286,0.062,0.96
+Mitrovicë,Prizren,3,10,4,4,0.619,0.273,0.986
+Mitrovicë,Rahovec,3,9,4,5,0.571,0.25,0.967
+Mitrovicë,Ranillug,3,11,4,3,0.667,0.3,0.847
+Mitrovicë,Shtime,2,10,5,4,0.571,0.182,0.978
+Mitrovicë,Shtërpcë,1,10,6,4,0.524,0.091,0.941
+Mitrovicë,Skenderaj,1,12,6,2,0.619,0.111,0.938
+Mitrovicë,Suharekë,2,9,5,5,0.524,0.167,0.963
+Mitrovicë,Viti,4,8,3,6,0.571,0.308,0.978
+Mitrovicë,Vushtrri,4,10,3,4,0.667,0.364,0.993
+Mitrovicë,Zubin Potok,2,12,5,2,0.667,0.222,0.911
+Mitrovicë,Zveçan,2,11,5,3,0.619,0.2,0.927
+Mitrovicë Veriore,Novobërdë,3,10,6,2,0.619,0.273,0.85
+Mitrovicë Veriore,Obiliq,4,10,5,2,0.667,0.364,0.982
+Mitrovicë Veriore,Partesh,5,11,4,1,0.762,0.5,0.784
+Mitrovicë Veriore,Pejë,5,9,4,3,0.667,0.417,0.995
+Mitrovicë Veriore,Podujevë,4,11,5,1,0.714,0.4,0.976
+Mitrovicë Veriore,Prishtinë,2,4,7,8,0.286,0.118,0.957
+Mitrovicë Veriore,Prizren,5,10,4,2,0.714,0.455,0.993
+Mitrovicë Veriore,Rahovec,6,10,3,2,0.762,0.545,0.972
+Mitrovicë Veriore,Ranillug,5,11,4,1,0.762,0.5,0.889
+Mitrovicë Veriore,Shtime,4,10,5,2,0.667,0.364,0.967
+Mitrovicë Veriore,Shtërpcë,3,10,6,2,0.619,0.273,0.949
+Mitrovicë Veriore,Skenderaj,2,11,7,1,0.619,0.2,0.918
+Mitrovicë Veriore,Suharekë,4,9,5,3,0.619,0.333,0.952
+Mitrovicë Veriore,Viti,5,7,4,5,0.571,0.357,0.964
+Mitrovicë Veriore,Vushtrri,5,9,4,3,0.667,0.417,0.983
+Mitrovicë Veriore,Zubin Potok,2,10,7,2,0.571,0.182,0.909
+Mitrovicë Veriore,Zveçan,3,10,6,2,0.619,0.273,0.936
+Novobërdë,Obiliq,2,12,3,4,0.667,0.222,0.86
+Novobërdë,Partesh,3,13,2,3,0.762,0.375,0.839
+Novobërdë,Pejë,2,10,3,6,0.571,0.182,0.857
+Novobërdë,Podujevë,2,13,3,3,0.714,0.25,0.884
+Novobërdë,Prishtinë,1,7,4,9,0.381,0.071,0.776
+Novobërdë,Prizren,2,11,3,5,0.619,0.2,0.835
+Novobërdë,Rahovec,4,12,1,4,0.762,0.444,0.915
+Novobërdë,Ranillug,3,13,2,3,0.762,0.375,0.897
+Novobërdë,Shtime,3,13,2,3,0.762,0.375,0.888
+Novobërdë,Shtërpcë,4,15,1,1,0.905,0.667,0.964
+Novobërdë,Skenderaj,1,14,4,2,0.714,0.143,0.924
+Novobërdë,Suharekë,2,11,3,5,0.619,0.2,0.885
+Novobërdë,Viti,3,9,2,7,0.571,0.25,0.883
+Novobërdë,Vushtrri,2,10,3,6,0.571,0.182,0.878
+Novobërdë,Zubin Potok,2,14,3,2,0.762,0.286,0.915
+Novobërdë,Zveçan,3,14,2,2,0.81,0.429,0.943
+Obiliq,Partesh,2,11,4,4,0.619,0.2,0.749
+Obiliq,Pejë,3,10,3,5,0.619,0.273,0.984
+Obiliq,Podujevë,4,14,2,1,0.857,0.571,0.992
+Obiliq,Prishtinë,1,6,5,9,0.333,0.067,0.928
+Obiliq,Prizren,3,11,3,4,0.667,0.3,0.978
+Obiliq,Rahovec,3,10,3,5,0.619,0.273,0.972
+Obiliq,Ranillug,2,11,4,4,0.619,0.2,0.85
+Obiliq,Shtime,3,12,3,3,0.714,0.333,0.98
+Obiliq,Shtërpcë,2,12,4,3,0.667,0.222,0.955
+Obiliq,Skenderaj,2,14,4,1,0.762,0.286,0.943
+Obiliq,Suharekë,3,11,3,4,0.667,0.3,0.957
+Obiliq,Viti,6,11,0,4,0.81,0.6,0.983
+Obiliq,Vushtrri,5,12,1,3,0.81,0.556,0.995
+Obiliq,Zubin Potok,3,14,3,1,0.81,0.429,0.936
+Obiliq,Zveçan,4,14,2,1,0.857,0.571,0.949
+Partesh,Pejë,3,10,3,5,0.619,0.273,0.769
+Partesh,Podujevë,2,12,4,3,0.667,0.222,0.755
+Partesh,Prishtinë,2,7,4,8,0.429,0.143,0.686
+Partesh,Prizren,3,11,3,4,0.667,0.3,0.774
+Partesh,Rahovec,4,11,2,4,0.714,0.4,0.817
+Partesh,Ranillug,4,13,2,2,0.81,0.5,0.85
+Partesh,Shtime,2,11,4,4,0.619,0.2,0.788
+Partesh,Shtërpcë,3,13,3,2,0.762,0.375,0.812
+Partesh,Skenderaj,1,13,5,2,0.667,0.125,0.752
+Partesh,Suharekë,2,10,4,5,0.571,0.182,0.79
+Partesh,Viti,3,8,3,7,0.524,0.231,0.771
+Partesh,Vushtrri,2,9,4,6,0.524,0.167,0.768
+Partesh,Zubin Potok,1,12,5,3,0.619,0.111,0.692
+Partesh,Zveçan,2,12,4,3,0.667,0.222,0.778
+Pejë,Podujevë,2,10,6,3,0.571,0.182,0.986
+Pejë,Prishtinë,2,5,6,8,0.333,0.125,0.956
+Pejë,Prizren,5,11,3,2,0.762,0.5,0.997
+Pejë,Rahovec,3,8,5,5,0.524,0.231,0.982
+Pejë,Ranillug,3,10,5,3,0.619,0.273,0.89
+Pejë,Shtime,1,8,7,5,0.429,0.077,0.979
+Pejë,Shtërpcë,2,10,6,3,0.571,0.182,0.958
+Pejë,Skenderaj,0,10,8,3,0.476,0.0,0.934
+Pejë,Suharekë,4,10,4,3,0.667,0.364,0.967
+Pejë,Viti,4,7,4,6,0.524,0.286,0.976
+Pejë,Vushtrri,5,10,3,3,0.714,0.455,0.989
+Pejë,Zubin Potok,2,11,6,2,0.619,0.2,0.921
+Pejë,Zveçan,3,11,5,2,0.667,0.3,0.945
+Podujevë,Prishtinë,0,6,5,10,0.286,0.0,0.926
+Podujevë,Prizren,2,11,3,5,0.619,0.2,0.978
+Podujevë,Rahovec,4,12,1,4,0.762,0.444,0.987
+Podujevë,Ranillug,2,12,3,4,0.667,0.222,0.86
+Podujevë,Shtime,4,14,1,2,0.857,0.571,0.993
+Podujevë,Shtërpcë,2,13,3,3,0.714,0.25,0.97
+Podujevë,Skenderaj,3,16,2,0,0.905,0.6,0.969
+Podujevë,Suharekë,3,12,2,4,0.714,0.333,0.978
+Podujevë,Viti,5,11,0,5,0.762,0.5,0.994
+Podujevë,Vushtrri,5,13,0,3,0.857,0.625,0.996
+Podujevë,Zubin Potok,2,14,3,2,0.762,0.286,0.951
+Podujevë,Zveçan,3,14,2,2,0.81,0.429,0.966
+Prishtinë,Prizren,3,7,7,4,0.476,0.214,0.949
+Prishtinë,Rahovec,1,4,9,7,0.238,0.059,0.919
+Prishtinë,Ranillug,2,7,8,4,0.429,0.143,0.815
+Prishtinë,Shtime,0,5,10,6,0.238,0.0,0.915
+Prishtinë,Shtërpcë,1,7,9,4,0.381,0.071,0.889
+Prishtinë,Skenderaj,0,8,10,3,0.381,0.0,0.879
+Prishtinë,Suharekë,1,5,9,6,0.286,0.062,0.923
+Prishtinë,Viti,3,4,7,7,0.333,0.176,0.921
+Prishtinë,Vushtrri,2,5,8,6,0.333,0.125,0.941
+Prishtinë,Zubin Potok,0,7,10,4,0.333,0.0,0.849
+Prishtinë,Zveçan,0,6,10,5,0.286,0.0,0.869
+Prizren,Rahovec,3,9,4,5,0.571,0.25,0.978
+Prizren,Ranillug,2,10,5,4,0.571,0.182,0.889
+Prizren,Shtime,1,9,6,5,0.476,0.083,0.972
+Prizren,Shtërpcë,2,11,5,3,0.619,0.2,0.943
+Prizren,Skenderaj,0,11,7,3,0.524,0.0,0.911
+Prizren,Suharekë,2,9,5,5,0.524,0.167,0.959
+Prizren,Viti,3,7,4,7,0.476,0.214,0.969
+Prizren,Vushtrri,3,9,4,5,0.571,0.25,0.98
+Prizren,Zubin Potok,1,11,6,3,0.571,0.1,0.908
+Prizren,Zveçan,2,11,5,3,0.619,0.2,0.935
+Rahovec,Ranillug,5,12,3,1,0.81,0.556,0.908
+Rahovec,Shtime,5,12,3,1,0.81,0.556,0.99
+Rahovec,Shtërpcë,4,12,4,1,0.762,0.444,0.98
+Rahovec,Skenderaj,2,12,6,1,0.667,0.222,0.961
+Rahovec,Suharekë,4,10,4,3,0.667,0.364,0.985
+Rahovec,Viti,6,9,2,4,0.714,0.5,0.988
+Rahovec,Vushtrri,4,9,4,4,0.619,0.333,0.983
+Rahovec,Zubin Potok,3,12,5,1,0.714,0.333,0.943
+Rahovec,Zveçan,4,12,4,1,0.762,0.444,0.972
+Ranillug,Shtime,3,12,3,3,0.714,0.333,0.874
+Ranillug,Shtërpcë,3,13,3,2,0.762,0.375,0.914
+Ranillug,Skenderaj,1,13,5,2,0.667,0.125,0.829
+Ranillug,Suharekë,3,11,3,4,0.667,0.3,0.873
+Ranillug,Viti,4,9,2,6,0.619,0.333,0.852
+Ranillug,Vushtrri,3,10,3,5,0.619,0.273,0.863
+Ranillug,Zubin Potok,1,12,5,3,0.619,0.111,0.819
+Ranillug,Zveçan,2,12,4,3,0.667,0.222,0.867
+Shtime,Shtërpcë,3,13,3,2,0.762,0.375,0.964
+Shtime,Skenderaj,3,15,3,0,0.857,0.5,0.973
+Shtime,Suharekë,4,12,2,3,0.762,0.444,0.992
+Shtime,Viti,5,10,1,5,0.714,0.455,0.996
+Shtime,Vushtrri,4,11,2,4,0.714,0.4,0.992
+Shtime,Zubin Potok,2,13,4,2,0.714,0.25,0.923
+Shtime,Zveçan,3,13,3,2,0.762,0.375,0.951
+Shtërpcë,Skenderaj,1,14,4,2,0.714,0.143,0.967
+Shtërpcë,Suharekë,2,11,3,5,0.619,0.2,0.953
+Shtërpcë,Viti,3,9,2,7,0.571,0.25,0.961
+Shtërpcë,Vushtrri,2,10,3,6,0.571,0.182,0.966
+Shtërpcë,Zubin Potok,2,14,3,2,0.762,0.286,0.964
+Shtërpcë,Zveçan,3,14,2,2,0.81,0.429,0.982
+Skenderaj,Suharekë,2,13,1,5,0.714,0.25,0.973
+Skenderaj,Viti,3,11,0,7,0.667,0.3,0.972
+Skenderaj,Vushtrri,3,13,0,5,0.762,0.375,0.965
+Skenderaj,Zubin Potok,1,15,2,3,0.762,0.167,0.928
+Skenderaj,Zveçan,1,14,2,4,0.714,0.143,0.947
+Suharekë,Viti,4,8,3,6,0.571,0.308,0.99
+Suharekë,Vushtrri,5,11,2,3,0.762,0.5,0.978
+Suharekë,Zubin Potok,2,12,5,2,0.667,0.222,0.899
+Suharekë,Zveçan,3,12,4,2,0.714,0.333,0.934
+Viti,Vushtrri,7,10,3,1,0.81,0.636,0.992
+Viti,Zubin Potok,4,11,6,0,0.714,0.4,0.933
+Viti,Zveçan,5,11,5,0,0.762,0.5,0.955
+Vushtrri,Zubin Potok,3,12,5,1,0.714,0.333,0.933
+Vushtrri,Zveçan,4,12,4,1,0.762,0.444,0.953
+Zubin Potok,Zveçan,4,16,0,1,0.952,0.8,0.989

@@ -1,0 +1,7 @@
+﻿,Isolation Forest,Mahalanobis,LOF,KNN distance,K-Means distance,One-Class SVM
+Isolation Forest,125,84,0,85,90,55
+Mahalanobis,84,124,0,76,108,55
+LOF,0,0,127,2,0,0
+KNN distance,85,76,2,136,88,71
+K-Means distance,90,108,0,88,136,65
+One-Class SVM,55,55,0,71,65,135

@@ -1,8 +1,13 @@
-﻿,flags,real errors caught,incorrect detections,precision_%,recall_%
-IQR (original),20751,9,20742,0.04,45.0
-Z-score (original),329,2,327,0.61,10.0
-MAD (log),13556,7,13549,0.05,35.0
-Contextual (MAD/group),15626,6,15620,0.04,30.0
-Isolation Forest,1360,1,1359,0.07,5.0
-Name - broad rule,508,14,494,2.76,70.0
-Name - refined rule,18,18,0,100.0,90.0
+﻿,evaluated on,flags,real errors caught,errors in scope,incorrect detections,precision_%,recall_%,F1
+IQR (original),"271,948 rows",20751,9,20,20742,0.04,45.0,0.001
+Z-score (original),"271,948 rows",329,2,20,327,0.61,10.0,0.011
+MAD (log),"271,948 rows",13556,7,20,13549,0.05,35.0,0.001
+Contextual (MAD/group),"271,948 rows",15626,6,20,15620,0.04,30.0,0.001
+Isolation Forest,"271,948 rows",1360,1,20,1359,0.07,5.0,0.001
+Mahalanobis,"271,948 rows",1360,3,20,1357,0.22,15.0,0.004
+Name - broad rule,"271,948 rows",508,14,20,494,2.76,70.0,0.053
+Name - refined rule,"271,948 rows",18,18,20,0,100.0,90.0,0.947
+LOF (sample),"27,194 rows",127,0,1,127,0.0,0.0,0.0
+KNN distance (sample),"27,194 rows",136,0,1,136,0.0,0.0,0.0
+K-Means distance (sample),"27,194 rows",136,0,1,136,0.0,0.0,0.0
+One-Class SVM (sample),"27,194 rows",135,0,1,135,0.0,0.0,0.0
